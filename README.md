@@ -10,6 +10,6 @@
 
 - ✨ Find more here: https://lucia-aranda.github.io/portfolio/ <img align="center" src="https://i.postimg.cc/pTb4mnGf/bookmark.gif" alt="GIF">
 
-- 🧪 Have fun with my pet project (beta) [exo](https://lucia-aranda.github.io/exo/) <img align="center" src="https://i.postimg.cc/QN6mPTQf/aqua-2.gif" alt="GIF">
+- 🧪 Have fun with my pet project (beta) [TutiPost](https://lucia-aranda.github.io/tuti-post/) <img align="center" src="https://i.postimg.cc/QN6mPTQf/aqua-2.gif" alt="GIF">
 
 <img src="https://i.postimg.cc/RVDP3HqW/lightbar.gif" alt="GIF" width="1000">
