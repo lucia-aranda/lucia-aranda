@@ -14,7 +14,7 @@
  independent projects, as well as collaborate with teams.
 </p>
 
-- 🪴 I'm currently learning **Linux, DynamoDB and Django** <img align="center" src="https://i.postimg.cc/HswxnQ62/CD-3.gif" alt="GIF" width="40" height="40">
+- 🪴 I'm currently learning **Linux** <img align="center" src="https://i.postimg.cc/HswxnQ62/CD-3.gif" alt="GIF" width="40" height="40">
 
 - ✨ Find more here: https://lucia-aranda.github.io/portfolio/ <img align="center" src="https://i.postimg.cc/pTb4mnGf/bookmark.gif" alt="GIF">
 
