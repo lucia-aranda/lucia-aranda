@@ -1,4 +1,4 @@
-## Hello <img align="" src="https://i.postimg.cc/4dcGMgM5/earth9.gif" alt="GIF" width="20" height="20">! I'm Lucy!
+## Hello <img align="" src="https://i.postimg.cc/4dcGMgM5/earth9.gif" alt="GIF" width="25" height="25"> ! <img align="left" src="" alt="" width="1" height="1"> I'm Lucy !
 
 <p align="center">
  Back-End web developer with a Front-End touch. Contributing in areas of code, design, installation, testing and maintenance of web systems.
