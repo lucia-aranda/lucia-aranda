@@ -1,4 +1,4 @@
-## Hello <img align="center" src="https://i.postimg.cc/4dcGMgM5/earth9.gif" alt="GIF" width="50" height="50">
+## Hello <img align="center" src="https://i.postimg.cc/4dcGMgM5/earth9.gif" alt="GIF" width="30" height="30"> !
 
 <h1 align="center">I'm Lucy</h1>
 
