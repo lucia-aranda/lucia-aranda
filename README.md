@@ -1,4 +1,3 @@
-<img src="https://64.media.tumblr.com/bfc11316bc885d46d0ed19b06986b0b7/8f3b966c768a7a38-47/s400x600/6da1489adcc8d60b30902abeaea9039799dbf392.gifv" alt="GIF" width="1000">
 ## Hello there!
 <!-- <img align="left" src="" alt="" width="1" height="1"><img align="center" src="https://i.postimg.cc/mk6SFvLv/rainbowfish.gif" alt="GIF"><img align="center" src="https://i.postimg.cc/QtC9WHFM/welcome.gif" alt="GIF"><img align="center" src="https://i.postimg.cc/mk6SFvLv/rainbowfish.gif" alt="GIF"> -->
 
