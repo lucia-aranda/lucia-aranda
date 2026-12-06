@@ -1,4 +1,6 @@
-## Hello there!
+## Hello
+
+<img align="left" src="" alt="" width="1" height="1"><img align="center" src="https://i.postimg.cc/4dcGMgM5/earth9.gif" alt="GIF">
 
 <h1 align="center">I'm Lucy</h1>
 
