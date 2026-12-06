@@ -10,7 +10,7 @@
  independent projects, as well as collaborate with teams and make enhanced use of AI.
 </p>
 
-- 📚 I'm currently learning **Linux and Tableau** <img align="center" src="https://i.postimg.cc/HswxnQ62/CD-3.gif" alt="GIF" width="50" height="50">
+- 📚 I'm currently learning **Linux and Tableau** <img align="center" src="https://i.postimg.cc/HswxnQ62/CD-3.gif" alt="GIF" width="35" height="35">
 
 - ✨ Find more here: https://lucia-aranda.github.io/portfolio/ <img align="center" src="https://i.postimg.cc/pTb4mnGf/bookmark.gif" alt="GIF">
 
