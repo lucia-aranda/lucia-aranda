@@ -10,9 +10,9 @@
  independent projects, as well as collaborate with teams and make enhanced use of AI.
 </p>
 
-- 📚 I'm currently learning **Linux and Tableau** <img align="center" src="https://i.postimg.cc/HswxnQ62/CD-3.gif" alt="GIF" width="40" height="40">
+- 📚 I'm currently learning **Linux and Tableau** <img align="center" src="https://i.postimg.cc/HswxnQ62/CD-3.gif" alt="GIF" width="20" height="20">
 
-- ✨ Find more here: https://lucia-aranda.github.io/portfolio/ <img align="center" src="https://i.postimg.cc/pTb4mnGf/bookmark.gif" alt="GIF">
+- ✨ Find more here: https://lucia-aranda.github.io/portfolio/ <img align="center" src="https://i.postimg.cc/pTb4mnGf/bookmark.gif" alt="GIF" width="20" height="20">
 
 - 🧪 Have fun with my pet project (beta) [exo](https://lucia-aranda.github.io/exo/) <img align="center" src="https://i.postimg.cc/QN6mPTQf/aqua-2.gif" alt="GIF">
 
