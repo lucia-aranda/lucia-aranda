@@ -6,7 +6,7 @@
  independent projects, as well as collaborate with teams and make AI enhanced use.
 </p>
 
-- 📚 I'm currently learning **Linux, PowerBI, and Tableau** <img align="center" src="https://i.postimg.cc/HswxnQ62/CD-3.gif" alt="GIF" width="33" height="33">
+- 📚 I'm currently learning **Linux, PowerBI, and Tableau** <img align="center" src="https://i.postimg.cc/HswxnQ62/CD-3.gif" alt="GIF" width="30" height="30">
 
 - 🧰 Tech stack: SQL, Python, Laravel, HTML, CSS, JavaScript, Claude, Excel, Haskell
 
